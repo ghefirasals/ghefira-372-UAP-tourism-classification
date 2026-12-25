@@ -26,7 +26,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 python -m streamlit run streamlit_app.py
 ```
-The app opens at `http://localhost:8501`.
+The app opens at `https://ghefira-372-uap-tourism-classification.streamlit.app/`.
 
 ## 3. Model Description
 
@@ -61,4 +61,4 @@ One-hot encoding of 9 features, with rare categories grouped. `Rating`, `UserId`
 The baseline always predicts "Couples". It has the highest accuracy but cannot recognise any other class, which is why macro F1 is used as the main metric. Confusion matrices and classification reports are in the project notebook (`.ipynb`). The web app explains each prediction using SHAP.
 
 ## 5. Live Demo
-[Open Tripmates](LINK_DEMO)
+[Open Tripmates](https://ghefira-372-uap-tourism-classification.streamlit.app/)
