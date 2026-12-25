@@ -1,0 +1,7 @@
+streamlit
+scikit-learn==1.6.1
+tensorflow==2.22.0
+pandas
+numpy
+joblib
+shap

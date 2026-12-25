@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@500;800&display=swap');
+.stApp p, .stApp label, .stApp button { font-family: "Nunito", sans-serif; }
+.stApp h1, .stApp h2, .stApp h3, .brand, .num { font-family: "Chewy", cursive !important; font-weight: 400; color: var(--accent) !important; }
+header[data-testid="stHeader"] { display: none; }
+.block-container { max-width: 1000px; background: rgba(255,255,255,.93); border-radius: 28px; padding: 1.5rem 2.2rem 2rem; margin-top: 1.5rem; margin-bottom: 13rem; }
+.brand { font-size: 2.2rem; }
+.hero h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.1; }
+.stButton button { border-radius: 30px; border: 2px solid var(--accent); }
+.stButton button[kind="primary"] { background: var(--accent) !important; }
+.stButton button[kind="primary"] p { color: #fff; }
+.card { border: 3px dashed var(--accent); border-radius: 6px; background: #fff; padding: 1rem 1.3rem; margin-bottom: 1rem; transform: rotate(-1deg); }
+.num { font-size: 2.6rem; }
+.row { display: grid; grid-template-columns: 9rem 1fr 4.5rem; gap: .8rem; align-items: center; margin: .45rem 0; }
+.bar { height: 16px; background: #f1ecee; border-radius: 10px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+.bar i.down { background: #a7a0a3; }

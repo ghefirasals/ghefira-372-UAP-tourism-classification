@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (macro),Recall (macro),F1 (macro),Precision (weighted),Recall (weighted),F1 (weighted)
+Baseline,0.4162,0.0832,0.2,0.1176,0.1732,0.4162,0.2446
+Logistic Regression,0.3496,0.3,0.38,0.2749,0.4341,0.3496,0.375
+Random Forest,0.3809,0.3032,0.3673,0.2818,0.4333,0.3809,0.3915
+FNN,0.3423,0.3005,0.3518,0.2817,0.4345,0.3423,0.37
